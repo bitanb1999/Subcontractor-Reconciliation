@@ -62,19 +62,6 @@ Think of it like a bank cheque that needs a signature:
 
 ---
 
-## 📊 The result for March (invoice CLC-26-0342)
-
-| | Amount |
-| --- | --- |
-| Total billed | **$172,929.50** |
-| ✅ Pay now | **$116,751.50** |
-| 🔴 Withhold (dispute) | **$45,705.50** (26.4%) |
-| 🟡 Hold until confirmed | **$10,472.50** |
-
-> 💡 **Headline:** The Two Rivers site (RVT-036) billed **$33,747.00**, and **none** of its 5 jobs are complete. One was never even assigned to a crew.
-
----
-
 ## 🔌 What's real vs. simulated in this demo
 
 | Piece | In the demo | In production |
