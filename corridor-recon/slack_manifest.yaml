@@ -1,0 +1,20 @@
+# Paste into https://api.slack.com/apps -> Create New App -> From a manifest
+display_information:
+  name: Invoice Recon Agent
+  description: Reconciles subcontractor invoices against Sitetracker and asks a human before emailing anyone.
+  background_color: "#1f2937"
+features:
+  bot_user:
+    display_name: Invoice Recon Agent
+    always_online: true
+oauth_config:
+  scopes:
+    bot:
+      - chat:write      # post the approval card, update it after a decision
+      - files:write     # attach the line-by-line CSV in the thread
+settings:
+  interactivity:
+    is_enabled: true    # Approve / Edit / Reject buttons and the edit modal
+  socket_mode_enabled: true   # no public URL needed; the bot connects out from your laptop
+  org_deploy_enabled: false
+  token_rotation_enabled: false
